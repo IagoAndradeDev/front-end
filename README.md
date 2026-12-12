@@ -10,6 +10,7 @@ A proposta é fornecer uma estrutura inicial pronta para novos projetos, evitand
 - **JavaScript** — linguagem de programação utilizada no projeto.
 - **Vite** — ferramenta de desenvolvimento e build.
 - **Tailwind CSS** — framework CSS para estilização de interfaces.
+- **Biome** — ferramenta para análise estática, formatação e identificação de problemas no código.
 - **ES Modules** — sistema de módulos com `import` e `export`.
 
 ## 📁 Estrutura do projeto
